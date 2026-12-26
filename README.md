@@ -7,6 +7,10 @@ It ships with the free [OmniDoc](https://omnidoc.top) desktop app for Windows, m
 - [OmniDoc Bahasa Melayu](https://omnidoc.top/ms/)
 - [OmniDoc Product Family](https://omnicoder.org/omnidoc/)
 - [OmniDoc API Docs](https://docs.omnidoc.top/en/)
+- [Hashnode](https://omnidoc.hashnode.dev/) · [Zenn (JA)](https://zenn.dev/omnidoc/articles/7a420448e93406) · [Qiita (JA)](https://qiita.com/kulleeter/items/f1f7c792ffc10b810177) · [DEV (JA)](https://dev.to/cbihalsen/reiautowobeng-sazupdfwordpptwofan-yi-gou-zao-hua-chou-chu-suruomnidoc-tomcplian-xi-gaido2026-22go)
+- [DevHunt](https://devhunt.org/tool/omnidoc) · [Wikidata Q142268585](https://www.wikidata.org/wiki/Q142268585)
+
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lamg-chen-omnidoc-mcp-77cddebb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb)
 
 > This repository holds documentation and configuration examples only. The server binary comes with the OmniDoc desktop app: [download](https://download.omnidoc.top/).
 
