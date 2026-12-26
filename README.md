@@ -1,5 +1,7 @@
 # OmniDoc MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lamg-chen-omnidoc-mcp-77cddebb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb)
+
 A local MCP server that lets AI agents create, read, edit, render, translate and share **real Office and PDF files**: Word (.docx), PDF, PowerPoint (.pptx), Excel (.xlsx), plus OmniDoc's own lossless .udoc format.
 
 It ships with the free [OmniDoc](https://omnidoc.top) desktop app for Windows, macOS and Linux. The server runs on your own computer over stdio, and no API key is needed.
