@@ -8,6 +8,8 @@ It ships with the free [OmniDoc](https://omnidoc.top) desktop app for Windows, m
 - [OmniDoc Product Family](https://omnicoder.org/omnidoc/)
 - [OmniDoc API Docs](https://docs.omnidoc.top/en/)
 - [Hashnode](https://omnidoc.hashnode.dev/) · [Zenn (JA)](https://zenn.dev/omnidoc/articles/7a420448e93406) · [DEV (JA)](https://dev.to/cbihalsen/reiautowobeng-sazupdfwordpptwofan-yi-gou-zao-hua-chou-chu-suruomnidoc-tomcplian-xi-gaido2026-22go)
+- [OmniDoc GitHub Org](https://github.com/omnidocai) · [OpenAPI 3.1](https://omnidoc.top/openapi.json) · [llms.txt](https://omnidoc.top/llms.txt)
+- [Capterra](https://www.capterra.com/p/10294611/OmniDoc/) · [Software Advice](https://www.softwareadvice.com/product/801928-OmniDoc/) · [SaaSHub](https://www.saashub.com/omnidoc-free-online-document-translator) · [Tiny Startups](https://www.tinystartups.com/startup/omnidoc) · [AINave](https://ainave.com/products/omnidoc) · [Not Human Search](https://nothumansearch.ai/site/omnidoc.top)
 - [DevHunt](https://devhunt.org/tool/omnidoc) · [Wikidata Q142268585](https://www.wikidata.org/wiki/Q142268585)
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lamg-chen-omnidoc-mcp-77cddebb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb)
