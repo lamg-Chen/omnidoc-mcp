@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.lamg-Chen/omnidoc-mcp",
+  "title": "OmniDoc MCP Server",
+  "description": "Local stdio MCP server for OmniDoc (56 tools): create, read, edit, render, translate and share real Word (.docx), PDF, PowerPoint (.pptx), Excel (.xlsx) and .udoc files.",
+  "version": "0.1.0",
+  "websiteUrl": "https://omnidoc.top",
+  "repository": {
+    "url": "https://github.com/lamg-Chen/omnidoc-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "omnidoc-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
