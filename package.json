@@ -1,0 +1,41 @@
+{
+  "name": "omnidoc-mcp",
+  "version": "0.1.0",
+  "description": "MCP stdio launcher for OmniDoc — create, read, edit, render, translate and share real Word, PDF, PowerPoint, Excel and .udoc files.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "omnidoc-mcp": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/smoke.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "omnidoc",
+    "pdf",
+    "docx",
+    "word",
+    "pptx",
+    "excel",
+    "xlsx",
+    "document",
+    "translate"
+  ],
+  "homepage": "https://omnidoc.top",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lamg-Chen/omnidoc-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lamg-Chen/omnidoc-mcp/issues"
+  }
+}

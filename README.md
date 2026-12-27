@@ -12,13 +12,28 @@ It ships with the free [OmniDoc](https://omnidoc.top) desktop app for Windows, m
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lamg-chen-omnidoc-mcp-77cddebb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb)
 
-> This repository holds documentation and configuration examples only. The server binary comes with the OmniDoc desktop app: [download](https://download.omnidoc.top/).
+> The MCP launcher (`npx -y github:lamg-Chen/omnidoc-mcp`) connects directly to the local `OmniDocAI` server shipped with the free OmniDoc desktop app: [download](https://download.omnidoc.top/).
 
 ## Connect it to your AI client
 
+**Via `npx` (recommended for Cursor, Claude Desktop, MCPWorld, Trae, Windsurf and any MCP client):**
+
+```json
+{
+  "mcpServers": {
+    "omnidoc": {
+      "command": "npx",
+      "args": ["-y", "github:lamg-Chen/omnidoc-mcp"]
+    }
+  }
+}
+```
+
+> Prerequisite: install the free [OmniDoc desktop app](https://download.omnidoc.top/) (Windows, macOS or Linux). `omnidoc-mcp` automatically discovers `OmniDocAI` in standard install paths, `PATH`, and Windows Registry; you can also override it via `OMNIDOC_BIN`. Verify anytime with `npx -y github:lamg-Chen/omnidoc-mcp --check`.
+
 **One click:** open the desktop app's **AI interface** page and install it into Claude Desktop, Trae, Qoder, WorkBuddy, Kiro and other supported clients.
 
-**By hand** (Cursor or any other MCP client): add this to the client's MCP configuration, with `command` pointing at `OmniDocAI` in your OmniDoc install folder.
+**Direct binary path** (without Node.js): add this to the client's MCP configuration, with `command` pointing at `OmniDocAI` in your OmniDoc install folder.
 
 ```json
 {
