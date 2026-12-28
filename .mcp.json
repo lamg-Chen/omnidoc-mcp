@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "omnidoc": {
+      "command": "npx",
+      "args": ["-y", "github:lamg-Chen/omnidoc-mcp"]
+    }
+  }
+}
