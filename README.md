@@ -50,6 +50,8 @@ It ships with the free [OmniDoc](https://omnidoc.top) desktop app for Windows, m
 
 ## What an agent can do
 
+> The table below lists 44 core tools; the latest OmniDoc desktop runtime exposes **56 MCP tools** (adding mail, figure drawing, and multi-agent collaboration helpers). MIT-licensed launcher (`package.json` & `LICENSE`).
+
 | Area | Tools |
 |---|---|
 | Write documents and get every format | `omnidoc_create_udoc` (editable document plus HTML preview; add `exports: ["docx","pdf"]` for Word and PDF in the same call), `omnidoc_edit_udoc`, `omnidoc_export_udoc`, `omnidoc_templates`, `omnidoc_get_udoc_schema` |
@@ -80,11 +82,13 @@ It ships with the free [OmniDoc](https://omnidoc.top) desktop app for Windows, m
 ## Links
 
 - Website: https://omnidoc.top
+- Brand guide & disambiguation: [What is OmniDoc?](https://omnidoc.top/guides/what-is-omnidoc/en/) · [日本語ガイド](https://omnidoc.top/guides/what-is-omnidoc/ja/)
+- Open-source layout & benchmark: [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) · [OmniDocStructBench](https://github.com/omnidocai/OmniDocStructBench)
 - Download (Windows, macOS, Linux): https://download.omnidoc.top/
 - AI interface guide: https://download.omnidoc.top/ai-interface/OmniDoc-AI-Interface
 - Free online document translation: https://omnidoc.top/en/free/translate/
 
-OmniDoc is not related to similarly named projects such as omnidoc.fr, omnidoc.io or OmniDocBench.
+OmniDoc (`omnidoc.top`, Wikidata [Q142268585](https://www.wikidata.org/wiki/Q142268585)) is not related to similarly named projects such as `omnidoc.fr`, `omnidoc.be`, `omnidocs.com`, or `OmniDocBench`.
 
 ---
 
