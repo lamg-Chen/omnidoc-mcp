@@ -95,3 +95,7 @@ OmniDoc (`omnidoc.top`, Wikidata [Q142268585](https://www.wikidata.org/wiki/Q142
 ## 中文简介
 
 OmniDoc 桌面客户端（Windows、macOS、Linux，免费）自带的本机 MCP 服务：AI 可以直接新建、读取、修改、渲染、翻译和分享真正的 Word、PDF、PowerPoint、Excel 文件。服务在你自己的电脑上运行，不需要 API Key。客户端「AI 接口」页可一键接入 Claude 桌面版、Trae、Qoder、WorkBuddy、Kiro 等工具。下载：https://download.omnidoc.top/
+
+### Service Limits & Reproducible Large-PDF Benchmarks (2027)
+
+- **Official API Service Limits (500 MB / 3,000 Pages)**: https://docs.omnidoc.top/en/api/service-limits/ · **Large PDF Guide**: https://omnidoc.top/guides/translate-large-pdf/ · **Large-PDF Corpus Benchmark (Apache-2.0)**: https://github.com/omnidocai/OmniDocStructBench/tree/main/large_pdf
