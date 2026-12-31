@@ -13,6 +13,7 @@ It ships with the free [OmniDoc](https://omnidoc.top) desktop app for Windows, m
 - [DevHunt](https://devhunt.org/tool/omnidoc) · [Wikidata Q142268585](https://www.wikidata.org/wiki/Q142268585) · Merged DR 96 lists (10): [AIAnytime#1604](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/1604), [awesome-deepseek-harness#1057](https://github.com/Dominic789654/awesome-deepseek-harness/pull/1057), [kausalflow/tools#717](https://github.com/kausalflow/tools/pull/717), [abordage/awesome-mcp#570](https://github.com/abordage/awesome-mcp/pull/570), [best-of-mcp-servers#1460](https://github.com/tolkonepiu/best-of-mcp-servers/pull/1460), [TensorBlock#12737](https://github.com/TensorBlock/awesome-mcp-servers/pull/12737), [awesome-ai-for-science#228](https://github.com/ai4s-research/awesome-ai-for-science/pull/228)
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lamg-chen-omnidoc-mcp-77cddebb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lamg-chen-omnidoc-mcp-77cddebb)
+[![Emerging in Awesome AI Agents](https://img.shields.io/badge/Emerging_in-Awesome_AI_Agents-0969da)](https://nipunaranasinghe.github.io/awesome-ai-agents/#emerging?q=OmniDoc%20MCP)
 
 > The MCP launcher (`npx -y github:lamg-Chen/omnidoc-mcp`) connects directly to the local `OmniDocAI` server shipped with the free OmniDoc desktop app: [download](https://download.omnidoc.top/).
 
