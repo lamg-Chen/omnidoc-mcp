@@ -1,0 +1,14 @@
+{
+  "name": "omnidoc-mcp",
+  "version": "0.1.0",
+  "description": "Local stdio MCP server (56 tools) for creating, editing, rendering, extracting, and layout-preserving translation of PDF, Word, Excel, PowerPoint, EPUB, and LaTeX documents across 259 languages, plus Zotero integration.",
+  "repository": "https://github.com/lamg-Chen/omnidoc-mcp",
+  "homepage": "https://omnidoc.top/",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "OmniDoc MCP",
+    "shortDescription": "56 local document & translation MCP tools (PDF/Office/LaTeX/EPUB, 259 languages)",
+    "composerIcon": "./assets/icon.svg"
+  }
+}
