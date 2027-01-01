@@ -1,8 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.lamg-Chen/omnidoc-mcp",
   "title": "OmniDoc MCP Server",
-  "description": "OmniDoc stdio MCP (56 runtime / 44+ docs): edit & translate PDF, DOCX, PPTX, XLSX, .udoc.",
+  "description": "Local 56-tool stdio MCP server to create, edit, OCR, convert & translate PDF, DOCX, PPTX, XLSX.",
   "version": "0.1.0",
   "websiteUrl": "https://omnidoc.top",
   "repository": {
