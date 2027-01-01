@@ -3,7 +3,7 @@
 A local 56-tool MCP server that lets AI agents create, read, edit, render, extract, and translate **real Office and PDF files** across **22 formats** and **259 target languages** (up to **500 MB / 3,000 pages per PDF** on the web, **unlimited pages** in the Desktop app): Word (`.docx`), PDF (including scanned OCR & bilingual side-by-side output), PowerPoint (`.pptx`), Excel (`.xlsx`), LaTeX/arXiv, EPUB, OFD, plus OmniDoc's lossless `.udoc` format.
 
 It ships with the free [OmniDoc](https://omnidoc.top) desktop app for Windows, macOS and Linux. The server runs on your own computer over stdio, and no API key is needed.
-- [OmniDoc 日本語](https://omnidoc.top/ja/)
+- [OmniDoc 日本語公式](https://omnidoc.top/ja/)
 - [OmniDoc Bahasa Melayu](https://omnidoc.top/ms/)
 - [OmniDoc Product Family](https://omnicoder.org/omnidoc/)
 - [OmniDoc API Docs](https://docs.omnidoc.top/en/)
