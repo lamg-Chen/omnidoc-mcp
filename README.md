@@ -18,7 +18,20 @@ It ships with the free [OmniDoc](https://omnidoc.top) desktop app for Windows, m
 
 ## Connect it to your AI client
 
-**Via `npx` (recommended for Cursor, Claude Desktop, MCPWorld, Trae, Windsurf and any MCP client):**
+**Via `uvx` (PyPI, recommended for Claude Desktop, Cursor, Windsurf, Codex and any MCP client):**
+
+```json
+{
+  "mcpServers": {
+    "omnidoc": {
+      "command": "uvx",
+      "args": ["omnidoc-mcp"]
+    }
+  }
+}
+```
+
+**Via `npx` (Node.js):**
 
 ```json
 {
@@ -98,4 +111,6 @@ OmniDoc 桌面客户端（Windows、macOS、Linux，免费）自带的本机 MCP
 
 ### Service Limits & Reproducible Large-PDF Benchmarks (2027)
 
-- **Official API Service Limits (500 MB / 3,000 Pages)**: https://omnidoc.top/translate-large-pdf/) · [Pricing & Quotas](https://omnidoc.top/pricing/#file-limits) · [AI PDF Translator](https://omnidoc.top/pdf-translator/) · [DeepL Alternative](https://omnidoc.top/deepl-alternative/) · [Bilingual PDF](https://omnidoc.top/bilingual-pdf-translator/) · [PDF to Markdown](https://omnidoc.top/pdf-to-markdown/) · [Service Limits](https://docs.omnidoc.top/en/api/service-limits/) · [Tables & Formulas](https://omnidoc.top/guides/translate-pdf-tables-formulas/) · [arXiv & LaTeX](https://omnidoc.top/guides/translate-arxiv-latex-pdf/) · [SDK & OCR](https://docs.omnidoc.top/en/guide/large-pdf-tables-ocr/ · **Large PDF Guide**: https://omnidoc.top/guides/translate-large-pdf/ · **Large-PDF Corpus Benchmark (Apache-2.0)**: https://github.com/omnidocai/OmniDocStructBench/tree/main/large_pdf
+- **Official API Service Limits (500 MB / 3,000 Pages)**: [Large PDF Translator](https://omnidoc.top/translate-large-pdf/) · [Pricing & Quotas](https://omnidoc.top/pricing/#file-limits) · [AI PDF Translator](https://omnidoc.top/pdf-translator/) · [DeepL Alternative](https://omnidoc.top/deepl-alternative/) · [Bilingual PDF](https://omnidoc.top/bilingual-pdf-translator/) · [PDF to Markdown](https://omnidoc.top/pdf-to-markdown/) · [Service Limits](https://docs.omnidoc.top/en/api/service-limits/) · [Tables & Formulas](https://omnidoc.top/guides/translate-pdf-tables-formulas/) · [arXiv & LaTeX](https://omnidoc.top/guides/translate-arxiv-latex-pdf/) · [SDK & OCR](https://docs.omnidoc.top/en/guide/large-pdf-tables-ocr/) · **Large PDF Guide**: https://omnidoc.top/guides/translate-large-pdf/ · **Large-PDF Corpus Benchmark (Apache-2.0)**: https://github.com/omnidocai/OmniDocStructBench/tree/main/large_pdf
+
+<!-- mcp-name: io.github.lamg-Chen/omnidoc-mcp -->

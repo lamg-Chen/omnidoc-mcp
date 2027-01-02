@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omnidoc-mcp"
+version = "0.1.0"
+description = "OmniDoc local 56-tool stdio MCP server launcher — create, read, edit, render, OCR, convert, and translate PDF, DOCX, PPTX, XLSX, and .udoc files."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "OmniDoc", email = "support@omnidoc.top" }
+]
+keywords = [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "omnidoc",
+    "pdf-translator",
+    "document-translation",
+    "ocr",
+    "pdf",
+    "docx",
+    "pptx",
+    "xlsx",
+    "udoc",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://omnidoc.top"
+Documentation = "https://docs.omnidoc.top/en/"
+Repository = "https://github.com/lamg-Chen/omnidoc-mcp"
+Download = "https://download.omnidoc.top/"
+
+[project.scripts]
+omnidoc-mcp = "omnidoc_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
