@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "omnidoc-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "OmniDoc local 56-tool stdio MCP server launcher — create, read, edit, render, OCR, convert, and translate PDF, DOCX, PPTX, XLSX, and .udoc files."
 readme = "README.md"
 license = { text = "MIT" }

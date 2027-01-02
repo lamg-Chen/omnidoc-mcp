@@ -1,6 +1,6 @@
 {
   "name": "omnidoc-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.lamg-Chen/omnidoc-mcp",
   "description": "OmniDoc MCP stdio server launcher — create, read, edit, render, translate and share real Word (.docx), PDF, PowerPoint (.pptx), Excel (.xlsx) and .udoc files.",
   "license": "MIT",

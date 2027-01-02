@@ -3,7 +3,7 @@
   "name": "io.github.lamg-Chen/omnidoc-mcp",
   "title": "OmniDoc MCP Server",
   "description": "Local 56-tool stdio MCP server to create, edit, OCR, convert & translate PDF, DOCX, PPTX, XLSX.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://omnidoc.top",
   "repository": {
     "url": "https://github.com/lamg-Chen/omnidoc-mcp",
@@ -14,7 +14,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "omnidoc-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
